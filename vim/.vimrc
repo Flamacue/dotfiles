@@ -17,6 +17,10 @@ call plug#end()
 
 syntax on
 colorscheme codedark
+set tabstop=4
+set shiftwidth=4
+set softtabstop=4
+set expandtab
 
 " Leader Key
 let mapleader = "\<space>"
